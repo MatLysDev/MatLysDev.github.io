@@ -1,21 +1,27 @@
-body {
-  padding: 2rem;
+* {
   box-sizing: border-box;
-  margin: 0;
-  min-height: 100vh;
-  background-color: #0f172a;
-  background-image: radial-gradient(
-    ellipse at 25% 10%,
-    #233a5a 0%,
-    transparent 55%
-  );
-  /* Most text inside the body inherits this colour and font. */
-  color: #e2e8f0;
-  
-  font-family: "Space Grotesk", system-ui, sans-serif;
 }
 
-/* "a" selects every HTML <a> link and gives it its own colour. */
-a {
-  color: #5eead4;
+body {
+  margin: 0;
+  font-family: system-ui, sans-serif;
+}
+
+.surface {
+  min-height: 70vh;
+  padding: 12vh 8vw;
+  background: #bacbd2;
+  color: #202c33;
+}
+
+.surface a {
+  color: inherit;
+}
+
+.underground {
+  min-height: 120vh;
+  padding: 3rem 8vw;
+  border-top: 12px solid #51493e;
+  background: linear-gradient(to bottom, #36383e, #151820);
+  color: #f0ede6;
 }
