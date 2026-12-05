@@ -63,6 +63,15 @@ a {
   background: currentColor;
 }
 
+.sidebar nav a[aria-current="location"] {
+  color: white;
+  font-weight: 700;
+}
+
+.sidebar nav a[aria-current="location"]::before {
+  width: 2.5rem;
+}
+
 .sidebar nav a:hover,
 .sidebar nav a:focus-visible {
   color: white;
@@ -85,7 +94,8 @@ a {
 }
 
 .projects-menu:hover .project-list,
-.projects-menu:focus-within .project-list {
+.projects-menu:focus-within .project-list,
+.projects-menu > a[aria-current="location"] + .project-list {
   display: grid;
   gap: 0.5rem;
 }
