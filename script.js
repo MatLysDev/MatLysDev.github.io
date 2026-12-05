@@ -28,14 +28,16 @@ function highlightCurrent(sections, switchPoint) {
     }
   }
 
-  for (const { link } of sections) {
-    if (link === currentLink) {
-       // Give the winning link aria-current="location"
-      link.setAttribute("aria-current", "location");
-       // Clear the highlight from every other link in this group.
-    } else {
-      link.removeAttribute("aria-current");
-    }
+ for (const { link, section } of sections) {
+  const isCurrent = link === currentLink;
+
+  section.classList.toggle("is-current", isCurrent);
+
+  if (isCurrent) {
+    link.setAttribute("aria-current", "location");
+  } else {
+    link.removeAttribute("aria-current");
+  }
   }
 }
 

@@ -135,13 +135,18 @@ a {
   padding: 2rem 1rem;
 }
 
-/* Light up Example 1 when its sidebar link is current. */
-body:has(.project-list a[href="#example-1"][aria-current="location"]) #example-1 {
+/* Light up whichever project the JavaScript marks as current. */
+.underground article.is-current {
   background-image: radial-gradient(
     ellipse at 15% 40%,
     rgb(255 190 95 / 20%),
     transparent 70%
   );
+}
+
+/* Let the last project's top edge reach the scroll switch point. */
+.underground article:last-of-type {
+  min-height: 75vh;
 }
 
 /* Touchscreen visitors can tap a project directly. */
