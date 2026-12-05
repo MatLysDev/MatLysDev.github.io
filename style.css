@@ -86,11 +86,15 @@ a {
 }
 
 .project-list a {
-  font-size: 0.85rem;
+  font-size: 0.75rem;
 }
 
 .sidebar .project-list a::before {
-  width: 0.65rem;
+  width: 0.4rem;
+}
+
+.sidebar .project-list a[aria-current="location"]::before {
+  width: 0.75rem;
 }
 
 .projects-menu:hover .project-list,
