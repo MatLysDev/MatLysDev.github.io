@@ -130,6 +130,19 @@ a {
   background: linear-gradient(to bottom, #36383e, #151820);
   color: #f0ede6;
 }
+/* Leave room around the project text for the light to spread. */
+.underground article {
+  padding: 2rem 1rem;
+}
+
+/* Light up Example 1 when its sidebar link is current. */
+body:has(.project-list a[href="#example-1"][aria-current="location"]) #example-1 {
+  background-image: radial-gradient(
+    ellipse at 15% 40%,
+    rgb(255 190 95 / 20%),
+    transparent 70%
+  );
+}
 
 /* Touchscreen visitors can tap a project directly. */
 @media (hover: none) {
@@ -159,3 +172,4 @@ a {
     padding-top: 1.5rem;
   }
 }
+
