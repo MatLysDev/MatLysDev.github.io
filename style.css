@@ -133,6 +133,7 @@ a {
 /* Leave room around the project text for the light to spread. */
 .underground article {
   padding: 2rem 1rem;
+  scroll-margin-top: 24vh;
 }
 
 /* Light up whichever project the JavaScript marks as current. */
