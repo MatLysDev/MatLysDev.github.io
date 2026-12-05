@@ -1,21 +1,112 @@
+/* Page layout */
 * {
   box-sizing: border-box;
 }
 
 body {
+  --sidebar-width: 10rem;
+
   margin: 0;
-  font-family: system-ui, sans-serif;
+  padding-left: var(--sidebar-width);
+  font-family: "Space Grotesk", system-ui, sans-serif;
 }
 
+a {
+  color: inherit;
+}
+
+/* Sidebar */
+.sidebar {
+  position: fixed;
+  inset: 0 auto 0 0;
+  width: var(--sidebar-width);
+  padding: 3rem 1.25rem 1.25rem;
+  display: flex;
+  flex-direction: column;
+  overflow-y: auto;
+  background: #111c35;
+  color: #cbd5e1;
+}
+
+.sidebar-greeting {
+  margin: 0;
+  font-size: 0.9rem;
+}
+
+.sidebar-name {
+  margin: 0.25rem 0 0;
+  font-size: 3rem;
+  font-weight: 700;
+  line-height: 1;
+  color: #f1f5f9;
+}
+
+/* Section links */
+.sidebar nav {
+  display: grid;
+  gap: 1rem;
+  margin-top: 2.5rem;
+}
+
+.sidebar nav a {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  text-decoration: none;
+}
+
+.sidebar nav a::before {
+  content: "";
+  width: 1.5rem;
+  height: 1px;
+  flex-shrink: 0;
+  background: currentColor;
+}
+
+.sidebar nav a:hover,
+.sidebar nav a:focus-visible {
+  color: white;
+}
+
+/* Projects submenu */
+.project-list {
+  display: none;
+  list-style: none;
+  margin: 0;
+  padding: 0.5rem 0 0 1rem;
+}
+
+.project-list a {
+  font-size: 0.85rem;
+}
+
+.sidebar .project-list a::before {
+  width: 0.65rem;
+}
+
+.projects-menu:hover .project-list,
+.projects-menu:focus-within .project-list {
+  display: grid;
+  gap: 0.5rem;
+}
+
+/* The automatic top margin pushes the logo to the bottom left. */
+.github-link {
+  align-self: flex-start;
+  margin-top: auto;
+  padding-top: 2rem;
+}
+
+.github-link img {
+  display: block;
+}
+
+/* Surface and underground sections */
 .surface {
   min-height: 70vh;
   padding: 12vh 8vw;
   background: #bacbd2;
   color: #202c33;
-}
-
-.surface a {
-  color: inherit;
 }
 
 .underground {
@@ -24,4 +115,33 @@ body {
   border-top: 12px solid #51493e;
   background: linear-gradient(to bottom, #36383e, #151820);
   color: #f0ede6;
+}
+
+/* Touchscreen visitors can tap a project directly. */
+@media (hover: none) {
+  .project-list {
+    display: grid;
+    gap: 0.5rem;
+  }
+}
+
+/* On narrow screens, place the sidebar above the page content. */
+@media (max-width: 600px) {
+  body {
+    padding-left: 0;
+  }
+
+  .sidebar {
+    position: static;
+    width: 100%;
+    padding: 1.5rem;
+  }
+
+  .sidebar nav {
+    margin-top: 1.5rem;
+  }
+
+  .github-link {
+    padding-top: 1.5rem;
+  }
 }

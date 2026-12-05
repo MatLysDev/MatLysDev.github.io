@@ -16,18 +16,50 @@
 
 
   </head>
-  <body>
-    <header class="surface">
-      <h1>Mat</h1>
+
+<body>
+  <aside class="sidebar">
+    <div class="sidebar-intro">
+      <p class="sidebar-greeting">Hello <span aria-hidden="true">👋</span>, I’m</p>
+      <h1 class="sidebar-name">Mat</h1>
+    </div>
+
+    <nav aria-label="section List">
+      <a href="#about">About</a>
+
+      
+      <div class="projects-menu">
+        <a href="#projects">Projects</a>
+
+        <ul class="project-list">
+          <li><a href="#example-1">Example 1</a></li>
+        </ul>
+      </div>
+    </nav>
+
+    <a class="github-link"
+       href="https://github.com/MatLysDev"
+       aria-label="MatLysDev on GitHub">
+      <img src="https://cdn.simpleicons.org/github/cbd5e1"
+           width="32" height="32" alt="">
+    </a>
+  </aside>
+
+  <main>
+    <header class="surface" id="about">
+      <h2>About</h2>
       <p>I build games and tools.</p>
       <a href="#projects">Explore my projects ↓</a>
-      <a href="https://github.com/MatLysDev">GitHub</a>
     </header>
 
-    <main id="projects" class="underground">
+    <section class="underground" id="projects">
       <h2>Projects</h2>
-      <h3> example 1</h3>
-      <p> explaning example text </p>
-    </main>
-  </body>
+
+      <article id="example-1">
+        <h3>Example 1</h3>
+        <p>Example project description.</p>
+      </article>
+    </section>
+  </main>
+</body>
 </html>
