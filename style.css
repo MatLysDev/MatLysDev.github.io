@@ -24,7 +24,7 @@ a {
   display: flex;
   flex-direction: column;
   overflow-y: auto;
-  background: #111c35;
+  background: #202630;
   color: #cbd5e1;
 }
 
@@ -64,7 +64,7 @@ a {
 }
 
 .sidebar nav a[aria-current="location"] {
-  color: white;
+  color: #f5dfa6;
   font-weight: 700;
 }
 
@@ -117,25 +117,89 @@ a {
 
 /* Surface and underground sections */
 .surface {
+  position: relative;
   min-height: 70vh;
   padding: 12vh 8vw;
-  background: #bacbd2;
+  background-color: #bacbd2;
+  background-image: radial-gradient(
+  circle at 78% 32%,
+  #f5dfa6 0 28px,
+  transparent 29px );
   color: #202c33;
+}
+.surface a {
+  display: inline-block;
+  padding: 0.65rem 1rem;
+  border: 1px solid currentColor;
+  border-radius: 0.4rem;
+  color: #202630;
+  text-decoration: none;
+}
+
+.surface a:hover,
+.surface a:focus-visible {
+  background: #202630;
+  color: #f5dfa6;
+}
+.surface::before,
+.surface::after {
+  content: "";
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  width: 100%;
+  height: 60px;
+  background: #51493e;
+  pointer-events: none;
+  clip-path: polygon(
+    0% 48%, 14% 32%, 24% 38%, 39% 18%,
+    53% 28%, 66% 42%, 74% 68%, 78% 88%,
+    83% 64%, 91% 43%, 100% 38%, 100% 100%, 0% 100%
+  );
+}
+
+.surface::before {
+  bottom: 5px;
+  background: #768563;
 }
 
 .underground {
   min-height: 120vh;
   padding: 3rem 8vw;
   border-top: 12px solid #51493e;
-  background: linear-gradient(to bottom, #36383e, #151820);
+  background: linear-gradient(to bottom, #36383e 0%, #151820 40%, #0d0f14 100%);
   color: #f0ede6;
 }
-/* Leave room around the project text for the light to spread. */
+.underground > h2 {
+  margin: 0 0 1.5rem;
+  font-size: clamp(2rem, 4vw, 3rem);
+  line-height: 1.1;
+}
+
 .underground article {
+  min-height: 45vh;
   padding: 2rem 1rem;
   scroll-margin-top: 24vh;
 }
+/* Draw a rock seam above each project after the first. */
+.underground article + article {
+  position: relative;
+}
 
+.underground article + article::before {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 8px;
+  background: #625c54;
+  pointer-events: none;
+  clip-path: polygon(
+    0% 30%, 22% 55%, 45% 15%, 68% 45%, 84% 25%, 100% 60%,
+    100% 85%, 84% 55%, 68% 75%, 45% 50%, 22% 80%, 0% 65%
+  );
+}
 /* Light up whichever project the JavaScript marks as current. */
 .underground article.is-current {
   background-image: radial-gradient(
