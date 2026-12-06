@@ -230,6 +230,17 @@ a {
     100% 85%, 84% 55%, 68% 75%, 45% 50%, 22% 80%, 0% 65%
   );
 }
+.underground article:nth-of-type(1) {
+  background-color: rgb(150 127 104 / 9%);
+}
+
+.underground article:nth-of-type(2) {
+  background-color: rgb(108 126 143 / 7%);
+}
+
+.underground article:nth-of-type(3) {
+  background-color: rgb(8 12 18 / 22%);
+}
 /* Light up whichever project the JavaScript marks as current. */
 .underground article.is-current {
   background-image: radial-gradient(
@@ -259,17 +270,38 @@ a {
   }
 
   .sidebar {
-    position: static;
-    width: 100%;
-    padding: 1.5rem;
-  }
-
-  .sidebar nav {
-    margin-top: 1.5rem;
-  }
-
-  .github-link {
-    padding-top: 1.5rem;
-  }
+  position: static;
+  width: 100%;
+  padding: 1.5rem;
+  display: grid;
+  grid-template-columns: 1fr auto;
+  align-items: center;
 }
 
+.github-link {
+  grid-column: 2;
+  grid-row: 1;
+  align-self: center;
+  margin: 0;
+  padding: 0.5rem;
+}
+
+.sidebar nav {
+  grid-column: 1 / -1;
+  margin-top: 1.5rem;
+}
+}
+
+.surface-intro {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 1.5rem 3rem;
+}
+
+.surface-photo {
+  display: block;
+  width: clamp(150px, 18vw, 220px);
+  height: auto;
+  border-radius: 0.75rem;
+}

@@ -8,6 +8,7 @@
     <meta name="viewport" content="width=device-width, initial-scale=1">    <!-- use the device screen width when laying out the page on a phone -->
 
     <title>Mateusz Lys | Portfolio</title>  
+    <link rel="icon" type="image/png" href="images/favicon.png">
 
 
     <link rel="stylesheet"
@@ -18,7 +19,7 @@
 
   </head>
 
-<body>
+<body id="top">
   <aside class="sidebar">
     <div class="sidebar-intro">
       <p class="sidebar-greeting">Hello <span aria-hidden="true">👋</span>, I’m</p>
@@ -48,12 +49,23 @@
   </aside>
 
   <main>
-    <header class="surface" id="about">
+   <header class="surface" id="about">
+  <div class="surface-intro">
+    <div>
       <h2>About</h2>
       <p>I build games and tools.</p>
       <a href="#projects">Explore my projects ↓</a>
-      <span class="cave-mouth" aria-hidden="true"></span>
-    </header>
+    </div>
+
+    <img class="surface-photo"
+         src="images/caving-waterfall.gif"
+         alt="Mat wearing an orange helmet beneath a waterfall at a cave entrance"
+         width="750"
+         height="1000">
+  </div>
+
+  <span class="cave-mouth" aria-hidden="true"></span>
+</header>
 
     <section class="underground" id="projects">
       <h2>Projects</h2>
@@ -72,7 +84,7 @@
         <h3>Example 3</h3>
         <p>Example project description.</p>
       </article>
-      <a class="back-to-surface" href="#about">Back to surface ↑</a>
+      <a class="back-to-surface" href="#top">Back to surface ↑</a>
     </section>
 
   </main>
