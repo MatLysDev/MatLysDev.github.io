@@ -104,11 +104,22 @@ a {
   gap: 0.5rem;
 }
 
-/* The automatic top margin pushes the logo to the bottom left. */
-.github-link {
-  align-self: flex-start;
+/* Keep GitHub and Email me together at the bottom of the sidebar. */
+.sidebar-contact {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
   margin-top: auto;
   padding-top: 2rem;
+}
+
+.github-link img {
+  display: block;
+}
+
+.email-link {
+  color: #f5dfa6;
+  text-underline-offset: 0.2em;
 }
 
 .github-link img {
@@ -278,7 +289,7 @@ a {
   align-items: center;
 }
 
-.github-link {
+.sidebar-contact {
   grid-column: 2;
   grid-row: 1;
   align-self: center;
