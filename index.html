@@ -26,16 +26,17 @@
       <h1 class="sidebar-name">Mat</h1>
     </div>
 
-    <nav aria-label="section List">
+    <nav aria-label="Portfolio sections">
      <a href="#about" data-section-link aria-current="location">About</a>
 
       <div class="projects-menu">
         <a href="#projects" data-section-link>Projects</a>
 
         <ul class="project-list">
-          <li><a href="#example-1">Example 1</a></li>
-          <li><a href="#example-2">Example 2</a></li>
-          <li><a href="#example-3">Example 3</a></li>
+          <li><a href="#island-generator">Island generator</a></li>
+          <li><a href="#job-tracker">Job tracker</a></li>
+          <li><a href="#coin-classifier">Coin classifier</a></li>
+          <li><a href="#file-organiser">File organiser</a></li>
         </ul>
       </div>
     </nav>
@@ -56,8 +57,8 @@
    <header class="surface" id="about">
   <div class="surface-intro">
     <div>
-      <h2>About</h2>
-      <p>I build games and tools.</p>
+      <h2>About Me</h2>
+      <p>I'm an archaeology graduate and self taught programmer based in Manchester. My interests lie in game development, simulations and building software that allows me to explore new ideas and solve interesting problems.</p>
       <a href="#projects">Explore my projects ↓</a>
     </div>
 
@@ -74,19 +75,52 @@
     <section class="underground" id="projects">
       <h2>Projects</h2>
 
-      <article id="example-1">
-        <h3>Example 1</h3>
-        <p>Example project description.</p>
+      <article id="island-generator">
+        <div class="project-copy">
+          <p class="project-stack">C++ · SFML · ImGui</p>
+          <h3>Procedural Island Generator</h3>
+          <p>I built a terrain editor that turns a seed into an island map. Fractal noise gives the terrain variation, and a falloff map shapes the coastlines. The controls let you change the terrain and tile colours before exporting a PNG.</p>
+          <a href="https://github.com/MatLysDev/C-Procedural-Island-Generator" aria-label="View Procedural Island Generator on GitHub">View on GitHub</a>
+        </div>
+        <a class="project-preview" href="images/island-generator.png" aria-label="Open full-size screenshot of Procedural Island Generator">
+          <img src="images/island-generator.png" alt="Generated islands alongside the noise controls and tile editor" loading="lazy">
+        </a>
       </article>
 
-      <article id="example-2">
-        <h3>Example 2</h3>
-        <p>Example project description.</p>
+      <article id="job-tracker">
+        <div class="project-copy">
+          <p class="project-stack">Java · Swing · SQLite</p>
+          <h3>Job Application Tracker</h3>
+          <p>I wanted one place to see where I had applied. The tracker saves edits as I make them and lets me filter jobs by status. Each application has its own database ID, so two roles with the same title can be updated independently.</p>
+          <a href="https://github.com/MatLysDev/SQL-PROJECT" aria-label="View Job Application Tracker on GitHub">View on GitHub</a>
+        </div>
+        <a class="project-preview" href="images/job-tracker.png" aria-label="Open full-size screenshot of Job Application Tracker">
+          <img src="images/job-tracker.png" alt="Job tracker showing three applications with different statuses and dates" loading="lazy">
+        </a>
       </article>
 
-      <article id="example-3">
-        <h3>Example 3</h3>
-        <p>Example project description.</p>
+      <article id="coin-classifier">
+        <div class="project-copy">
+          <p class="project-stack">Python · PyTorch · Gradio</p>
+          <h3>Ancient Coin Mint Classifier</h3>
+          <p>My archaeology degree led me to ask whether a photograph could identify where a coin was minted. I trained the final layer of a pretrained ResNet-50 on 113 mint classes. The local demo shows class numbers because the original mint labels are unavailable.</p>
+          <a href="https://github.com/MatLysDev/Archaeology-Classifier-ML-" aria-label="View Ancient Coin Mint Classifier on GitHub">View on GitHub</a>
+        </div>
+        <a class="project-preview" href="images/coin-classifier.png" aria-label="Open full-size screenshot of Ancient Coin Mint Classifier">
+          <img src="images/coin-classifier.png" alt="Local prototype displaying a coin photograph and ranked class numbers" loading="lazy">
+        </a>
+      </article>
+
+      <article id="file-organiser">
+        <div class="project-copy">
+          <p class="project-stack">C# · .NET · JSON</p>
+          <h3>Console File Organiser</h3>
+          <p>A command-line tool for sorting files in a folder by extension. You can preview the proposed folders, decide how to handle duplicate filenames, and check a log of the files moved.</p>
+          <a href="https://github.com/MatLysDev/C-Console-App-File-Organizer" aria-label="View Console File Organiser on GitHub">View on GitHub</a>
+        </div>
+        <a class="project-preview" href="images/file-organiser.png" aria-label="Open full-size screenshot of Console File Organiser">
+          <img src="images/file-organiser.png" alt="Console summary with the number of files moved into each category" loading="lazy">
+        </a>
       </article>
       <a class="back-to-surface" href="#top">Back to surface ↑</a>
     </section>
